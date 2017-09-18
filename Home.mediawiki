@@ -1,4 +1,4 @@
-== Introduction to Programming with Java ==
+== Programming with Java ==
 '''Instructor: Trayan Iliev'''<br>
 '''E-mail: t_iliev@ fmi.uni-sofia.bg'''
 
