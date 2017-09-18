@@ -11,12 +11,12 @@
 |- 
 |1
 |Основни принципи и понятия при обектно-ориентираната разработка на софтуер – абстракция, капсулация, модулност, йерархичност, типизация, конкурентност, продължителност на съществуването. Класове, обекти, интерфейс, имплементация, наследяване и особености при тяхната реализация в езика Java™.  Полиморфизъм.
-|[http://iproduct.org/wp-content/uploads/2016/02/Programming_In_Java_1_short.pdf Programming_In_Java_1_short.pdf], <br>TIJ3 - Ch1 : Introduction to Objects
+|[https://github.com/iproduct/course-java-npmg/blob/master/Presentations/Programming_In_Java_1.pdf Programming_In_Java_1.pdf], <br>TIJ3 - Ch1 : Introduction to Objects
 
 |-
 |2
 |Въведение в графичната нотация за обектно-ориентирано моделиране ''Unified Modelling Language (UML™)'' - ''Class'' диаграми.  Характеристики на Java™ като съвременен език за обектно-ориентирано, мрежово и Интернет програмиране. Библиотеки приложни класове (Java API). 
-|[http://iproduct.org/wp-content/uploads/2016/02/Programming_In_Java_1_short.pdf Programming_In_Java_1_short.pdf], <br>TIJ3 - Ch1 : Introduction to Objects, <br>[https://en.wikipedia.org/wiki/Class_diagram Wikipedia: Диаграма на класове], <br>Фаулър, М., UML. Основи. Софтпрес, 2004
+[https://github.com/iproduct/course-java-npmg/blob/master/Presentations/Programming_In_Java_1.pdf Programming_In_Java_1.pdf], <br>TIJ3 - Ch1 : Introduction to Objects, <br>[https://en.wikipedia.org/wiki/Class_diagram Wikipedia: Диаграма на класове], <br>Фаулър, М., UML. Основи. Софтпрес, 2004
 
 |-
 |3
