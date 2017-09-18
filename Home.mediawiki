@@ -2,7 +2,7 @@
 '''Instructor: Trayan Iliev'''<br>
 '''E-mail: t_iliev@ fmi.uni-sofia.bg'''
 
-IMPORTANT: All course participants should register with valid e-mail in [https://docs.google.com/spreadsheets/d/1tt0hpD6e3vkwLwvjqD5dAzC0CMdqheC3hdXHEe2Ndlg/edit?usp=sharing Shared document in GoogleDocs].
+IMPORTANT: All course participants should register with valid e-mail in [https://docs.google.com/spreadsheets/d/18wwF0cVkR6YHSa8gF5XwaWe-0offVsaDRF7BSxce5hA/edit?usp=sharing].
 
 === Main Learning Resources/Textbooks: ===
 # '''TIJ3''': Thinking in Java - 3rd edition, Bruce Eckel - [http://www.mindviewinc.com/downloads/TIJ-3rd-edition4.0.zip]
