@@ -21,7 +21,7 @@
 |-
 |3
 |Вградени типове данни в езика Java™. Променливи и константи. Създаване на нови типове данни – класове, методи и атрибути. Създаване, компилиране и изпълнение на Java™ програма. Използване на интегрирана среда за разработка на софтуер Eclipse. Коментари и стил на документиране.
-|[https://github.com/iproduct/course-java-npmg/raw/master/Presentations/Programming_In_Java_1.pdf Programming_In_Java_2.pdf], TIJ3 - Ch2 : Everything is an Object, <br>[http://www.vogella.com/tutorials/Eclipse/article.html Best Eclipse IDE Tutorial (Lars Vogell)]
+|[https://github.com/iproduct/course-java-npmg/raw/master/Presentations/Programming_In_Java_2.pdf Programming_In_Java_2.pdf], TIJ3 - Ch2 : Everything is an Object, <br>[http://www.vogella.com/tutorials/Eclipse/article.html Best Eclipse IDE Tutorial (Lars Vogell)]
 
 |-
 |4
