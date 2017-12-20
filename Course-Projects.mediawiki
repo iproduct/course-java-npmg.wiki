@@ -1,5 +1,7 @@
 '''Using Model-View-Contoller architectural pattern'''
 
+==Schedule==
+
 {| class="wikitable"
 |+ '''Project Activitis'''
 |-
@@ -14,5 +16,8 @@
 |2
 |Present first version of the project - MVC application with console input/output.
 |31.01.2018
-
 |}
+
+==Activities Description==
+#The project theme and team should be added to course projects table in [https://docs.google.com/spreadsheets/d/1V3nrgZk4xDxXc8AUbePvOduY_vvqPHP7Ij40Xc1H5Yw/edit?usp=sharing Course projects table in Google Docs].
+#The project summary should be prepared using [https://github.com/iproduct/course-java-npmg/raw/master/Presentations/Progjects%20and%20Requirements%20Specification.pdf this course project template].  
