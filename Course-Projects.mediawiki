@@ -1,0 +1,12 @@
+=Course Projects=
+'''Using Model-View-Contoller architectural pattern'''
+
+{| class="wikitable"
+|+ '''Project Activitis'''
+|-
+! No
+! Activity
+! Due date
+|- 
+|1
+!Present project summary and add project and team it to spreadsheet in [https://docs.google.com/spreadsheets/d/1V3nrgZk4xDxXc8AUbePvOduY_vvqPHP7Ij40Xc1H5Yw/edit?usp=sharing Google docs].
