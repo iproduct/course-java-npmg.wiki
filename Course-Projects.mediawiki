@@ -9,4 +9,10 @@
 |- 
 |1
 |Present project summary and add project and team to the spreadsheet in [https://docs.google.com/spreadsheets/d/1V3nrgZk4xDxXc8AUbePvOduY_vvqPHP7Ij40Xc1H5Yw/edit?usp=sharing Google docs].
+|10.01.2018
+|- 
+|2
+|Present first version of the project - MVC application with console input/output.
+|31.01.2018
+
 |}
