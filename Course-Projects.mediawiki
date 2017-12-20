@@ -20,5 +20,5 @@
 
 ==Activities Description==
 #The project theme and team should be added to course projects table in [https://docs.google.com/spreadsheets/d/1V3nrgZk4xDxXc8AUbePvOduY_vvqPHP7Ij40Xc1H5Yw/edit?usp=sharing Course projects spreadsheet in Google Docs].
-#The project summary should be prepared using [https://github.com/iproduct/course-java-npmg/blob/master/Presentations/Progjects%20and%20Requirements%20Specification.pdf this course project template].  
+#The project summary should be prepared using [https://github.com/iproduct/course-java-npmg/raw/master/Presentations/project_summary.docx this course project template]. More information about projects is available in [https://github.com/iproduct/course-java-npmg/blob/master/Presentations/Progjects%20and%20Requirements%20Specification.pdf following presentation].  
  
