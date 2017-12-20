@@ -35,23 +35,23 @@
 |-
 |6
 |Инициализация на членове на обекти, конструктори, финализиране и garbage collector. Конструктури по подразбиране. Method overloading. Видове инициализация. Инициализация на статични атрибути. Статични и нестатични блокове. Ред на инициализация.
-|TIJ3 - Ch4 : Initialization & Cleanup
+|TIJ3 - Ch4 : Initialization & Cleanup, <br>[https://github.com/iproduct/course-java-npmg/blob/master/Presentations/Programming_In_Java_3.pdf Programming_In_Java_3.pdf]
 
 
 |-
 |7
 |Масиви и работа с тях – инициализация, обхождане, сравняване, запълване, копиране, сортиране, търсене. Многомерни масиви. Програмна реализация на алгоритми използващи масиви - примери.
-|TIJ3 - Ch4 : Initialization & Cleanup : Array Initialization; <br>TIJ3 - Ch11 : Collections of Objects: Arrays
+|TIJ3 - Ch4 : Initialization & Cleanup : Array Initialization; <br>TIJ3 - Ch11 : Collections of Objects: Arrays, <br>[https://github.com/iproduct/course-java-npmg/blob/master/Presentations/Programming_In_Java_3.pdf Programming_In_Java_3.pdf]
 
 |-
 |8
 |Пакети и спецификатори за достъп – ''public, private, protected'', пакетна видимост. Многократно използване на класовете – наследяване и композиция. Синтаксис и семантика на наследяването в езика Java™. Критерии за избор на наследяване или композиция. Ред на инициализация при наследяване. Комбиниране на наследяване и композиция. Примери.
-|TIJ3 - Ch5 : Hiding the Implementation; <br>TIJ3 - Ch6 : Reusing Classes
+|TIJ3 - Ch5 : Hiding the Implementation; <br>TIJ3 - Ch6 : Reusing Classes,, <br>[https://github.com/iproduct/course-java-npmg/blob/master/Presentations/Programming_In_Java_3.pdf Programming_In_Java_3.pdf]
 
 |-
 |9
 |Автоматично преобразуване към базовия клас (''Upcasting''). ''Final'' данни, методи и класове. ''Blank finals''. ''Overriding''. Разлики между ''Overriding'' и ''Overloading'' - използване на анотации в кода. Полиморфизъм. Абстрактни класове и методи. Примери.
-|TIJ3 - Ch6 : Reusing Classes; <br>TIJ3 - Ch7 : Polymorphism
+|TIJ3 - Ch6 : Reusing Classes; <br>TIJ3 - Ch7 : Polymorphism, , <br>[https://github.com/iproduct/course-java-npmg/blob/master/Presentations/Programming_In_Java_3.pdf Programming_In_Java_3.pdf]
 
 |-
 |10
