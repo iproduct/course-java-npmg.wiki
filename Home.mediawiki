@@ -5,8 +5,8 @@
 IMPORTANT: All course participants should register with valid e-mail in [https://docs.google.com/spreadsheets/d/18wwF0cVkR6YHSa8gF5XwaWe-0offVsaDRF7BSxce5hA/edit?usp=sharing].
 
 === Main Learning Resources/Textbooks: ===
-# '''TIJ3''': Thinking in Java - 3rd edition, Bruce Eckel - [http://www.mindviewinc.com/downloads/TIJ-3rd-edition4.0.zip]
-# '''TIJ4''': Thinking in Java - 4th edition, Bruce Eckel - [http://www.mindviewinc.com/Books/TIJ4/]
+# '''TIJ4''': Thinking in Java - 4th edition, Bruce Eckel - [https://archive.org/details/TIJ4CcR1]
+# '''TIJ4''': Thinking in Java - 4th edition - Code Examples, Bruce Eckel - [https://github.com/BruceEckel/TIJ4-code]
 # '''IPJ''': Въведение в програмирането с Java, С. Наков и колектив - [http://www.introprogramming.info/intro-java-book/]
 # '''ODS''': Open Data Structures (in Java), Pat Morin - [http://opendatastructures.org/ods-java.pdf]
 # '''JD''': Java Data, Particle - [http://www.theparticle.com/javadata2.html]
