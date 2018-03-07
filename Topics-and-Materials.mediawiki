@@ -56,26 +56,26 @@
 |-
 |10
 |Интерфейси - предназначение, употреба, синтаксис. Класове реализиращи интерфейси (''implements''). Наследяване на интерфейси. Зависимост от интерфейси вместо от класове - ''Dependency Inversion Principle (DIP)''. Влагане на интерфейси и класове: вътрешни класове и интерфейси - предназначение, синтаксис, основни случаи на употреба. Моделиране с използване на наследяване, полиморфизъм, интерфейси и абстрактни класове - пример: колекции в Java™.
-|TIJ3 - Ch8: Interfaces & Inner Classes; <br>[https://en.wikipedia.org/wiki/SOLID_%28object-oriented_design%29 SOLID принципи (object-oriented design)]<br>TIJ3 - Ch11: Collections of Objects : Container taxonomy
+|TIJ3 - Ch8: Interfaces & Inner Classes; <br>[https://en.wikipedia.org/wiki/SOLID_%28object-oriented_design%29 SOLID принципи (object-oriented design)] <br>TIJ4 - Ch: Holding Your Objects
 
 |-
 |11
-|Статични и нестатични вътрешни класове. ''Closures'' - създаване на обект от вътрешния клас в контекста на обект от външния клас. Достъп до състоянието на обекта от външния клас във вътрешния - изсквания: ''final'' и ''effectively final''). Оператори ''инстанция.new'' и ''инстанция.this''. Анонимни вътрешни класове. Примери.
-|TIJ3 - Ch8: Interfaces & Inner Classes
-
-|-
-|12
-|Обработка на изключения. Класът ''Exception''.  ''Try'' блок и приложението му. Прихващане и предаване на изключение. Дефиниране на собствени изключения - основни конструктори. Програмен стек в момента на възникване на изключение (''stack trace''). Обработка на множество изключения - подредба на ''catch'' клаузите. ''Checked'' и ''not checked'' изключения - клас ''RuntimeException'' и особености при неговата употреба. Подаване на изключение като причина за друго изключение. Блок ''finally'' и неговата употреба.
-|TIJ3 - Ch9 : Error Handling with Exceptions
-
-|-
-|13
 |Използване на готови  структури от данни на езика Java™: колекции (''Collection'') и списъци (''List''), множества (''Set''), асоциативни списъци (''Map''), хеш-таблици. Основни интерфейси и конкретни класове за реализация. Сравнение на различните реализации и избор на реализация в зависимост от предназначението.
 | TIJ3 - Ch11: Collections of Objects; <br>[http://iproduct.org/wp-content/uploads/2016/02/Programming_In_Java_4_short.pdf Programming_In_Java_4_short.pdf]; <br>TIJ4 - Ch: Holding Your Objects
 
 |-
-|14
+|12
 |Създаване и използване на параметризирани типове данни (''Generics''). Параметризирани (''generic'') класове и методи. Примери за употреба. ''Diamond(&lt;&gt;)'' оператор и ''generic type inference''. Взаимо-заменяемост на параметризирани типове данни. ''Wildcard generics''. Особености при реализацията на параметризирани типове данни в Java™ - ''Type erasure'' срещу ''Reification''.
 | [http://iproduct.org/wp-content/uploads/2016/02/Programming_In_Java_4_short.pdf Programming_In_Java_4_short.pdf];<br>TIJ4 - Ch: Holding Your Objects; <br>OJT - [https://docs.oracle.com/javase/tutorial/java/generics/ Oracle® Generics Tutorial]
+
+|-
+|13
+|Обработка на изключения. Класът ''Exception''.  ''Try'' блок и приложението му. Прихващане и предаване на изключение. Дефиниране на собствени изключения - основни конструктори. Програмен стек в момента на възникване на изключение (''stack trace''). Обработка на множество изключения - подредба на ''catch'' клаузите. ''Checked'' и ''not checked'' изключения - клас ''RuntimeException'' и особености при неговата употреба. Подаване на изключение като причина за друго изключение. Блок ''finally'' и неговата употреба.
+|TIJ3 - Ch9 : Error Handling with Exceptions
+
+|-
+|14
+|Статични и нестатични вътрешни класове. ''Closures'' - създаване на обект от вътрешния клас в контекста на обект от външния клас. Достъп до състоянието на обекта от външния клас във вътрешния - изсквания: ''final'' и ''effectively final''). Оператори ''инстанция.new'' и ''инстанция.this''. Анонимни вътрешни класове. Примери.
+|TIJ3 - Ch8: Interfaces & Inner Classes
 
 |}
