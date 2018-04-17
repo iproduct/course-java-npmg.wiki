@@ -66,20 +66,20 @@
 |-
 |12
 |Graphical User Interface (GUI) application development with Java Abstract Windows Toolkit (AWT) and Swing libraries. Bootstrapping swing application. Main swing graphical components. Layout managers. Observer design pattern and event listeners. Model-View-Controller architectural pattern with Swing. Swing components and widgets. Setting application Look-and-Feel. Graphical building of web applications with Window Builder. 
-| TIJ4: Graphical User Interfaces; <br>[https://github.com/iproduct/course-java-npmg/raw/master/Presentations/Programming_In_Java_1.pdf GUI Application Development [pdf]]; <br>TIJ4 - Ch: Holding Your Objects
+| TIJ4: Graphical User Interfaces; <br>[https://github.com/iproduct/course-java-npmg/blob/master/Presentations/Programming_In_Java_6.pdf GUI Application Development presentation [pdf]]; <br>TIJ4 - Ch: Holding Your Objects
 
 |-
-|12
+|13
 |Създаване и използване на параметризирани типове данни (''Generics''). Параметризирани (''generic'') класове и методи. Примери за употреба. ''Diamond(&lt;&gt;)'' оператор и ''generic type inference''. Взаимо-заменяемост на параметризирани типове данни. ''Wildcard generics''. Особености при реализацията на параметризирани типове данни в Java™ - ''Type erasure'' срещу ''Reification''.
 | [http://iproduct.org/wp-content/uploads/2016/02/Programming_In_Java_4_short.pdf Programming_In_Java_4_short.pdf];<br>TIJ4 - Ch: Holding Your Objects; <br>OJT - [https://docs.oracle.com/javase/tutorial/java/generics/ Oracle® Generics Tutorial]
 
 |-
-|13
+|14
 |Обработка на изключения. Класът ''Exception''.  ''Try'' блок и приложението му. Прихващане и предаване на изключение. Дефиниране на собствени изключения - основни конструктори. Програмен стек в момента на възникване на изключение (''stack trace''). Обработка на множество изключения - подредба на ''catch'' клаузите. ''Checked'' и ''not checked'' изключения - клас ''RuntimeException'' и особености при неговата употреба. Подаване на изключение като причина за друго изключение. Блок ''finally'' и неговата употреба.
 |TIJ3 - Ch9 : Error Handling with Exceptions
 
 |-
-|14
+|15
 |Статични и нестатични вътрешни класове. ''Closures'' - създаване на обект от вътрешния клас в контекста на обект от външния клас. Достъп до състоянието на обекта от външния клас във вътрешния - изсквания: ''final'' и ''effectively final''). Оператори ''инстанция.new'' и ''инстанция.this''. Анонимни вътрешни класове. Примери.
 |TIJ3 - Ch8: Interfaces & Inner Classes
 
