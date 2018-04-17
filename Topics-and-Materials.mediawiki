@@ -65,6 +65,11 @@
 
 |-
 |12
+|Graphical User Interface (GUI) application development with Java Abstract Windows Toolkit (AWT) and Swing libraries. Bootstrapping swing application. Main swing graphical components. Layout managers. Observer design pattern and event listeners. Model-View-Controller architectural pattern with Swing. Swing components and widgets. Setting application Look-and-Feel. Graphical building of web applications with Window Builder. 
+| TIJ4: Graphical User Interfaces; <br>[https://github.com/iproduct/course-java-npmg/raw/master/Presentations/Programming_In_Java_1.pdf GUI Application Development [pdf]]; <br>TIJ4 - Ch: Holding Your Objects
+
+|-
+|12
 |Създаване и използване на параметризирани типове данни (''Generics''). Параметризирани (''generic'') класове и методи. Примери за употреба. ''Diamond(&lt;&gt;)'' оператор и ''generic type inference''. Взаимо-заменяемост на параметризирани типове данни. ''Wildcard generics''. Особености при реализацията на параметризирани типове данни в Java™ - ''Type erasure'' срещу ''Reification''.
 | [http://iproduct.org/wp-content/uploads/2016/02/Programming_In_Java_4_short.pdf Programming_In_Java_4_short.pdf];<br>TIJ4 - Ch: Holding Your Objects; <br>OJT - [https://docs.oracle.com/javase/tutorial/java/generics/ Oracle® Generics Tutorial]
 
