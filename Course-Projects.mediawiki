@@ -1,25 +1,6 @@
 '''Using Model-View-Contoller architectural pattern'''
 
-==Schedule==
-
-{| class="wikitable"
-|+ '''Project Activitis'''
-|-
-! No
-! Activity
-! Due date
-|- 
-|1
-|Present project summary and add project and team to the spreadsheet in [https://docs.google.com/spreadsheets/d/1V3nrgZk4xDxXc8AUbePvOduY_vvqPHP7Ij40Xc1H5Yw/edit?usp=sharing Course projects spreadsheet in Google docs].
-|10.01.2018
-|- 
-|2
-|Present first version of the project - MVC application with console input/output.
-|31.01.2018
-|}
-
 ==Activities Description==
-#The project name and participants should be added to [https://docs.google.com/spreadsheets/d/1V3nrgZk4xDxXc8AUbePvOduY_vvqPHP7Ij40Xc1H5Yw/edit?usp=sharing Course projects spreadsheet in Google Docs].
 
 #The project summary should be prepared using [https://github.com/iproduct/course-java-npmg/raw/master/Presentations/project_summary.docx this course project template]. More information about projects is available in [https://github.com/iproduct/course-java-npmg/blob/master/Presentations/Progjects%20and%20Requirements%20Specification.pdf this presentation].  
 
